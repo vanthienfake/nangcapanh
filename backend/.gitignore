@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+
+# Uploads & outputs (runtime data)
+uploads/
+outputs/
+
+# Test files
+test_backend.py
+
+# IDE
+.vscode/
+.idea/
